@@ -54,7 +54,7 @@ const Footer: React.FC<FooterProps> = ({ children }) => {
       </div>
       <div className={'z-10 col-span-1 lg:col-span-6'}>
         <h2 className={'text-xl md:text-bb-3xl font-grotesk'}>
-          Du möchtest mit uns zusammenarbeiten? Wir freuen uns auf ein Gespräch oder eine E-Mail.
+          Sie möchten mit uns zusammenarbeiten? Wir freuen uns auf ein Gespräch oder eine E-Mail.
         </h2>
         <div className='grid sm:grid-cols-[auto_auto_1fr] gap-4 mt-5'>
           <LinkButton
@@ -93,7 +93,7 @@ const Footer: React.FC<FooterProps> = ({ children }) => {
             <br />
             Fabian Schmidt <br />
             <br />
-            UStIdNr: DE358143925 <br />
+            USt-IdNr.: DE358143925 <br />
             © 2023 bitbetter GmbH <br />
           </div>
         </div>

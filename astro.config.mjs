@@ -44,6 +44,13 @@ export default defineConfig({
     }),
   },
   redirects: {
-    '/leistungen/camunda': '/leistungen/camunda-automatisierung',
+    // Camunda is no longer offered, send visitors to the automation page
+    '/leistungen/camunda': '/leistungen/automatisierung/',
+    '/leistungen/camunda-automatisierung': '/leistungen/automatisierung/',
+    // The Hamburg page and the pages about single technologies are now the development page
+    '/leistungen/softwareentwicklung-hamburg': '/leistungen/softwareentwicklung/',
+    '/leistungen/react': '/leistungen/softwareentwicklung/',
+    '/leistungen/nodejs': '/leistungen/softwareentwicklung/',
+    '/leistungen/nestjs': '/leistungen/softwareentwicklung/',
   },
 })

@@ -3,54 +3,49 @@ import { HeroSection, SectionGridContainer, AboutUsSection, ServicesSection } fr
 
 import BaseLayout from '@layouts/BaseLayout.astro'
 
-import { findCollectionItemsByIdOrTitle, loadLatestBlogPostsWithAuthors } from '../util/content'
+import { loadLatestBlogPostsWithAuthors } from '../util/content'
 import { getCardImage } from '../util/images'
+import ExampleSection from '@components/ExampleSection'
 import NewsSection from '@components/NewsSection'
 import WhoWeAreSection from '@components/WhoWeAreSection'
 import CustomersSectionDataWrapper from '@components/CustomersSectionDataWrapper.astro'
 import { getEntry } from 'astro:content'
 
-const devTools = [
-  'react',
-  'laravel',
-  'java',
-  'typescript',
-  'nodejs',
-  'php',
-  'astro',
-  'inertia',
-  'camunda',
-  'kirby',
-  'tailwind',
-  'nestjs',
+const services = [
+  {
+    title: 'Individuelle Automatisierung',
+    claim: 'Wiederkehrende Aufgaben laufen von allein',
+    text: 'Rechnungen ablegen, Daten übertragen, Benachrichtigungen verschicken: Wir verbinden Ihre bestehenden Systeme, damit Ihr Team das nicht mehr von Hand machen muss.',
+    href: '/leistungen/automatisierung/',
+    linkCaption: 'Mehr zur Automatisierung',
+  },
+  {
+    title: 'Individuelle Anwendungen',
+    claim: 'Software, genau für Ihr Unternehmen',
+    text: 'Wir entwickeln komplette Anwendungen nach Ihren Anforderungen, vom internen Werkzeug bis zum eigenen ERP-System. Oder wir erweitern die Software, die Sie schon nutzen.',
+    href: '/leistungen/softwareentwicklung/',
+    linkCaption: 'Mehr zur Entwicklung',
+  },
+  {
+    title: 'Open Source im eigenen Haus',
+    claim: 'Bewährte Software, passend eingerichtet',
+    text: 'Wir richten Open-Source-Software für Sie ein, passen sie an und übernehmen auf Wunsch Betrieb und Wartung. Paperless-ngx gibt es als Komplettpaket zum Festpreis.',
+    href: '/leistungen/paperless-ngx/',
+    linkCaption: 'Zum Paperless-Paket',
+  },
 ]
 
-const consultTools = [
-  'matrix',
-  'nextcloud',
-  'git',
-  'bitwarden',
-  'github',
-  'gitlab',
-  'markdown',
-  'keycloak',
-  'paperless-ngx',
-  'erpnext',
-  'n8n',
-]
-
-const team = (await Promise.all(['moritz', 'fabian'].map((id) => getEntry('authors', id)))).filter(
-  (author) => author !== undefined,
-)
-
-const devToolsItems = await findCollectionItemsByIdOrTitle('tools', devTools)
-const consultToolsItems = await findCollectionItemsByIdOrTitle('tools', consultTools)
+const team = (
+  await Promise.all(['moritz', 'fabian', 'kilian'].map((id) => getEntry('authors', id)))
+).filter((author) => author !== undefined)
 
 const latestBlogPosts = await Promise.all(
   (await loadLatestBlogPostsWithAuthors())
     .slice(0, 2)
     .map(async (post) => ({ ...post, cardImage: await getCardImage(post.data.image.src) })),
 )
+
+const contentClasses = 'py-16 md:py-28 px-5 lg:px-0'
 ---
 
 <BaseLayout>
@@ -58,33 +53,33 @@ const latestBlogPosts = await Promise.all(
     <HeroSection
       title={'Individuelle Software: Modern, bodenständig und\u00A0ohne Schnickschnack'}
       subtitle={
-        'Wir sind zweieinhalb Software-Entwickler aus Hamburg und lösen Probleme im Bereich der Digitalisierung: Making the world a bit better.'
+        'Wir sind drei Software-Entwickler aus Hamburg und lösen Probleme im Bereich der Digitalisierung: Making the world a bit better.'
       }
-      buttonCaption='Schreib uns'
+      buttonCaption='Schreiben Sie uns'
     />
   </SectionGridContainer>
   <SectionGridContainer
     className='bg-black overflow-hidden'
-    innerClassName='py-16 md:py-28 px-5 lg:px-0'
+    innerClassName={contentClasses}
     id='aboutus'
   >
     <AboutUsSection />
   </SectionGridContainer>
-  <SectionGridContainer
-    className='bg-white overflow-hidden'
-    innerClassName='py-16 md:py-28 px-5 lg:px-0'
-  >
+  <SectionGridContainer className='bg-white' breakpoint='xl' id='services'>
+    <ServicesSection services={services} />
+  </SectionGridContainer>
+  <SectionGridContainer className='bg-black overflow-hidden' innerClassName={contentClasses}>
+    <ExampleSection />
+  </SectionGridContainer>
+  <SectionGridContainer className='bg-white overflow-hidden' innerClassName={contentClasses}>
     <WhoWeAreSection authors={team} />
   </SectionGridContainer>
   <SectionGridContainer
     className='bg-black overflow-hidden'
-    innerClassName='py-16 md:py-28 px-5 lg:px-0'
+    innerClassName={contentClasses}
     id='news'
   >
     <NewsSection posts={latestBlogPosts} />
-  </SectionGridContainer>
-  <SectionGridContainer className='bg-white' breakpoint='xl' id='services'>
-    <ServicesSection developmentTechItems={devToolsItems} consultingTechItems={consultToolsItems} />
   </SectionGridContainer>
   <SectionGridContainer className='bg-white xl:pb-16' breakpoint='xl'>
     <CustomersSectionDataWrapper />
