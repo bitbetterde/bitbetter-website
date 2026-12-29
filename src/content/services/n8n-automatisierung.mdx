@@ -4,14 +4,14 @@ image:
   src: "@assets/images/leistungen/n8n-automatisierung/n8n-title.png"
   alt: Ein n8n Workflow-Editor mit verbundenen Nodes
 subtitle: Prozesse verbinden, Arbeit sparen
-teaser: "Wiederkehrende manuelle Aufgaben kosten Zeit und Nerven. n8n ist eine flexible Open-Source-Plattform, mit der sich Dienste und Abläufe ohne großen Aufwand miteinander verbinden lassen. Wir helfen bei Konzept, Einrichtung und laufender Betreuung auf Ihrem eigenen Server."
-keywords: n8n, workflow-automatisierung, automatisierung, integration, open source, self-hosted, no-code, low-code
+teaser: "Wiederkehrende manuelle Aufgaben kosten Zeit und Nerven. n8n ist eine flexible Plattform mit offen einsehbarem Quellcode, über die sich Dienste und Abläufe ohne großen Aufwand miteinander verbinden lassen. Wir helfen bei Konzept, Einrichtung und laufender Betreuung auf Ihrem eigenen Server."
+keywords: n8n, workflow-automatisierung, automatisierung, integration, self-hosted, no-code, low-code
 date: 2026-06-19
 ---
 import { LinkButton } from "@components";
 import ToolTag from "@components/ToolTag.astro";
 
-Wer im Alltag mit mehreren digitalen Diensten arbeitet, kennt das Problem: Daten müssen manuell von einem System ins nächste übertragen werden, Benachrichtigungen kommen zu spät oder gar nicht an, und wiederkehrende Aufgaben fressen wertvolle Zeit. Viele dieser Abläufe lassen sich automatisieren, man braucht dafür nur das richtige Werkzeug und jemanden, der es sinnvoll einsetzt. [n8n](https://n8n.io/) ist genau dieses Werkzeug: eine leistungsfähige, quelloffene Automatisierungsplattform, die sich selbst hosten lässt und mit hunderten von Diensten und APIs sprechen kann.
+Wer im Alltag mit mehreren digitalen Diensten arbeitet, kennt das Problem: Daten müssen manuell von einem System ins nächste übertragen werden, Benachrichtigungen kommen zu spät oder gar nicht an, und wiederkehrende Aufgaben fressen wertvolle Zeit. Viele dieser Abläufe lassen sich automatisieren, man braucht dafür nur das richtige Werkzeug und jemanden, der es sinnvoll einsetzt. [n8n](https://n8n.io/) ist genau dieses Werkzeug: eine leistungsfähige Automatisierungsplattform mit offen einsehbarem Quellcode, die sich selbst hosten lässt und mit hunderten von Diensten und APIs sprechen kann.
 
 
 ## Was kann n8n?
@@ -27,7 +27,7 @@ n8n funktioniert nach dem Prinzip von visuellen Workflows: Ein Auslöser startet
 
 ## Eigene n8n-Instanz: Setup und Betreuung
 
-Wer sensible Daten verarbeitet, also Rechnungen, Kundendaten oder interne Dokumente, sollte n8n lieber auf dem eigenen Server betreiben als in der Cloud. Der Aufwand für Einrichtung und laufenden Betrieb ist dabei nicht zu unterschätzen.
+Wer sensible Daten verarbeitet, also Rechnungen, Kundendaten oder interne Dokumente, sollte n8n lieber auf dem eigenen Server betreiben als in der Cloud. Der Aufwand für Einrichtung und laufenden Betrieb ist dabei nicht zu unterschätzen. Für interne Geschäftszwecke ist die selbst betriebene Community-Version von n8n kostenlos nutzbar.
 
 ### Sichere Anbindung an bestehende Dienste
 Wir richten die nötigen Zugänge, API-Keys und Authentifizierungsmechanismen sicher ein, damit n8n mit den richtigen Diensten sprechen kann, ohne unnötige Angriffsflächen zu öffnen.
@@ -51,7 +51,7 @@ Wir übernehmen die regelmäßige Wartung und stellen sicher, dass Updates einge
 4. Das Dokument wird automatisch über die Paperless-ngx-API hochgeladen
 5. Paperless-ngx erkennt den Inhalt per OCR, liest Absender und Datum aus und vergibt automatisch Tags wie "Rechnung" und den Korrespondenten
 6. Optional: Die Rechnung wird in Paperless markiert, sodass sie vor der Weiterverarbeitung kontrolliert werden kann
-7. Optional: Nach der Freigabe überträgt n8n die Rechnung direkt in eine Buchhaltungssoftware (z. B. Lexoffice, Sevdesk oder ERPNext) und erspart so den manuellen Import
+7. Optional: Nach der Freigabe überträgt n8n die Rechnung direkt in eine Buchhaltungssoftware (z. B. Lexware Office, Sevdesk oder ERPNext) und erspart so den manuellen Import
 
 Das Ergebnis: Eingangsrechnungen landen ohne manuelle Eingriffe sauber archiviert und durchsuchbar in Paperless-ngx, bei Bedarf direkt in der Buchhaltung gebucht, vollständig automatisiert, nachvollziehbar und zuverlässig.
 

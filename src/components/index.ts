@@ -8,9 +8,6 @@ import HeroSection from './HeroSection'
 import LinkButton from './LinkButton'
 import SectionGridContainer from './SectionGridContainer'
 import SectionMark from './SectionMark'
-import ServiceHeader from './ServiceHeader'
-import ServiceItem from './ServiceItem'
-import ServiceItemDivider from './ServiceItemDivider'
 import ServicesSection from './ServicesSection'
 
 export {
@@ -24,8 +21,5 @@ export {
   LinkButton,
   SectionGridContainer,
   SectionMark,
-  ServiceHeader,
-  ServiceItem,
-  ServiceItemDivider,
   ServicesSection,
 }

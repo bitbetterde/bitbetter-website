@@ -1,0 +1,72 @@
+---
+title: Individuelle Automatisierung für Ihr Unternehmen
+image:
+  src: "@assets/images/leistungen/automatisierung/automatisierung-title.png"
+  alt: "Der Weg einer Rechnung in vier Schritten: E-Mail, Paperless-ngx, Freigabe und DATEV"
+subtitle: Wiederkehrende Aufgaben laufen von allein
+teaser: "Herunterladen, umbenennen, abtippen, weiterleiten: Viele Aufgaben im Büro sind jeden Tag gleich. Wir verbinden Ihre bestehenden Systeme, damit Ihr Team das nicht mehr von Hand machen muss."
+keywords: automatisierung, prozessautomatisierung, rechnungseingang, datev, e-rechnung, paperless-ngx, n8n, schnittstellen
+date: 2026-12-28
+---
+import { LinkButton } from "@components";
+import StepList from "@components/StepList";
+
+Automatisierung lohnt sich dort, wo jemand immer wieder dieselben Schritte erledigt und Daten von einem Programm ins nächste trägt. Wenn sie sich bei Ihnen nicht lohnt, sagen wir Ihnen das.
+
+## Beispiel: Von der E-Mail bis zu DATEV
+
+Den Weg der Eingangsrechnungen haben wir für mehrere Kunden automatisiert. So kann das aussehen:
+
+<div class="not-prose my-10">
+  <StepList
+    columns={2}
+    steps={[
+      {
+        title: 'Rechnung kommt an',
+        text: 'Wie gewohnt per E-Mail, als PDF oder als E-Rechnung.',
+      },
+      {
+        title: 'Ablage in Paperless',
+        text: 'E-Mails und Anhänge werden automatisch in Paperless-ngx übertragen und sind dort durchsuchbar.',
+      },
+      {
+        title: 'Prüfen und freigeben',
+        text: 'Auf Wunsch schaut ein Mensch darauf, bevor es weitergeht.',
+      },
+      {
+        title: 'Weiter in die Buchhaltung',
+        text: 'Die Rechnung wird automatisch übergeben, zum Beispiel an DATEV.',
+      },
+    ]}
+  />
+</div>
+
+Damit auch E-Rechnungen lesbar sind, haben wir ein [eigenes Open-Source-Plugin für Paperless-ngx](https://github.com/bitbetterde/paperless-ngx-erechnung) entwickelt.
+
+## Was sich noch automatisieren lässt
+
+- **Daten abgleichen:** Kontakte, Aufträge oder Buchungen in mehreren Programmen auf demselben Stand halten
+- **Dokumente verteilen:** Anhänge und Formulare dort ablegen, wo sie gebraucht werden
+- **Bescheid geben:** Benachrichtigungen verschicken, wenn etwas ankommt, fehlt oder liegen bleibt
+
+## Womit wir arbeiten
+
+Das hängt von der Aufgabe ab: oft mit [n8n](/leistungen/n8n-automatisierung/) und [Paperless-ngx](/leistungen/paperless-ngx/), manchmal mit [Temporal](https://temporal.io/) oder ganz eigenem Code. Das alles kann auf Ihrem eigenen Server laufen, wenn Rechnungen und Kundendaten im Haus bleiben sollen. Auf Wunsch übernehmen wir auch Überwachung und Updates.
+
+## Was kostet das?
+
+Das hängt vom Ablauf ab, einen Festpreis gibt es deshalb nicht. Erzählen Sie uns, welche Aufgabe bei Ihnen zu viel Zeit kostet, und wir machen Ihnen ein Angebot.
+
+<div class="flex flex-wrap gap-4 not-prose items-center justify-center">
+  <LinkButton
+    variant={'dark'}
+    caption={"Gespräch buchen"}
+    href={'https://cal.bitbetter.de/team/bitbetter/projekt-anfrage'}
+    newTab={true}
+  />
+  <LinkButton
+    variant="grey"
+    caption={"E-Mail schreiben"}
+    href={'mailto:info@bitbetter.de'}
+  />
+</div>

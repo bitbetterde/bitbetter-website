@@ -1,0 +1,9 @@
+{
+  "firstName": "Kilian",
+  "lastName": "Krackhardt",
+  "image": {
+    "src": "@assets/images/kilian_avatar.webp",
+    "alt": "Initialen von Kilian Krackhardt"
+  },
+  "description": "ist seit 2025 als Werkstudent dabei. Schwerpunkte sind Erweiterungen für ERPNext und Paperless-ngx sowie automatisierte Abläufe mit n8n."
+}

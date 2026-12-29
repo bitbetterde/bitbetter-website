@@ -1,22 +1,4 @@
-import { getCollection, getEntry, type CollectionKey, type CollectionEntry } from 'astro:content'
-
-async function findCollectionItemsByIdOrTitle<C extends CollectionKey>(
-  collection: C,
-  ids: string[],
-): Promise<Array<CollectionEntry<C>['data']>> {
-  const allItems = await getCollection(collection)
-
-  return ids
-    .map(
-      (toolName) =>
-        allItems.find(
-          (tool) =>
-            tool.id.toLowerCase() === toolName.toLowerCase() ||
-            ('title' in tool.data && tool.data.title.toLowerCase() === toolName.toLowerCase()),
-        )?.data,
-    )
-    .filter(Boolean) as Array<CollectionEntry<C>['data']>
-}
+import { getCollection, getEntry } from 'astro:content'
 
 const getAllToolKeywords = async () => {
   const allTools = await getCollection('tools')
@@ -60,9 +42,4 @@ const loadLatestBlogPostsWithAuthors = async () => {
   return loadLatestBlogPostsWithAuthors
 }
 
-export {
-  getAllToolKeywords,
-  findCollectionItemsByIdOrTitle,
-  getVisibleBlogPosts,
-  loadLatestBlogPostsWithAuthors,
-}
+export { getAllToolKeywords, getVisibleBlogPosts, loadLatestBlogPostsWithAuthors }
